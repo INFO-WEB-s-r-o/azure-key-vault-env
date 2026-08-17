@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "eslint": "^7.4.0",
-    "standard": "^14.3.4"
+    "standard": "^17.1.2"
   },
   "repository": {
     "type": "git",
